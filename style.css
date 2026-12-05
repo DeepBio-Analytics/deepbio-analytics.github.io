@@ -246,7 +246,7 @@ section h2::after {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
     gap: 3rem;
-    align-items: start;
+    align-items: stretch;
 }
 
 .about-text p {
@@ -268,9 +268,12 @@ section h2::after {
     border: 1px solid var(--border);
     border-radius: 16px;
     padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
 }
 
-.glance-card h3 {
+.glance-card h3,
+.stack-group h3 {
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -283,9 +286,8 @@ section h2::after {
     list-style: none;
     display: grid;
     gap: 1rem;
-    margin-bottom: 1.75rem;
-    padding-bottom: 1.75rem;
-    border-bottom: 1px solid var(--border);
+    flex: 1;
+    align-content: space-evenly;
 }
 
 .glance-list li {
@@ -331,7 +333,28 @@ section h2::after {
     stroke-linejoin: round;
 }
 
-.glance-card .skill-tag {
+.stack-pane {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.stack-group {
+    padding: 1.5rem 1.75rem;
+}
+
+.stack-group + .stack-group {
+    border-left: 1px solid var(--border);
+}
+
+.stack-pane .skills {
+    gap: 0.6rem;
+}
+
+.stack-pane .skill-tag {
     background: var(--bg-primary);
     font-size: 0.9rem;
 }
@@ -364,7 +387,7 @@ section h2::after {
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
 }
 
@@ -979,6 +1002,15 @@ footer {
 
     .about-grid {
         grid-template-columns: 1fr;
+    }
+
+    .stack-pane {
+        grid-template-columns: 1fr;
+    }
+
+    .stack-group + .stack-group {
+        border-left: none;
+        border-top: 1px solid var(--border);
     }
 
     .services-grid,
