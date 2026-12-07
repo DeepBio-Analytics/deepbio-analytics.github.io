@@ -1,3 +1,1 @@
-# mk-mccann.github.io
-
-Personal website and electronic CV.
+Website for DeepBio Analytics (deepbioanalytics.com)
