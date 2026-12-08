@@ -1052,7 +1052,8 @@ footer {
 
 .service-card .client-affiliation {
     font-size: 0.9em;
-    font-style: italic;
+    font-weight: 500;
     opacity: 0.8;
     margin-bottom: 0.5rem;
+    color: var(--accent);
 }
