@@ -1049,3 +1049,10 @@ footer {
         margin: 0 0 1.25rem 0;
     }
 }
+
+.service-card .client-affiliation {
+    font-size: 0.9em;
+    font-style: italic;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+}
