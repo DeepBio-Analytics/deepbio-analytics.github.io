@@ -24,7 +24,7 @@
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
-                <li><button class="theme-toggle" onclick="toggleTheme()">🌓</button></li>
+                <li><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">🌓</button></li>
             </ul>
         </div>
     </nav>
@@ -32,126 +32,37 @@
 
     <section class="hero">
         <div class="container">
-            <img src="assets/profile-photo.jpg" alt="It's me, Matt!" class="profile-photo">
             <div class="hero-content">
-                <h1>Hi, I'm Matt</h1>
-                <p>Neuroscience PhD &amp; engineer. I help research teams design experiments, build custom systems, and turn complex data into answers.</p>
+                <div class="hero-intro">
+                    <img src="assets/profile-photo.jpg" alt="Matt McCann" class="profile-photo">
+                    <p class="hero-eyebrow">Hi, I'm Matt McCann, PhD</p>
+                </div>
+                <h1>Custom rigs and analysis pipelines for systems neuroscience labs</h1>
+                <p class="hero-subhead">I design, build, and hand off closed-loop experimental systems and data pipelines, documented so your lab can keep running them.</p>
+                <ul class="hero-points">
+                    <li>Closed-loop VR, motion capture &amp; hardware sync on tight latency budgets</li>
+                    <li>Analysis pipelines from raw imaging/video to publication figures</li>
+                    <li>A PhD-trained second opinion on design, before data collection</li>
+                </ul>
                 <div class="cta">
-                    <a href="projects.html" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="https://calendar.proton.me/bookings#SpGPV7SrcuXcGaLuqsTHWILnbEaezkFiw4X9XvOZFs0=" class="btn btn-primary" target="_blank" rel="noopener">Book a 30-min scoping call</a>
+                    <a href="projects.html" class="link-arrow">See past projects &rarr;</a>
                 </div>
+                <p class="hero-micro">No pitch. We'll scope the problem; if I'm not the right fit, I'll say so.</p>
             </div>
         </div>
     </section>
 
-
-    <section id="about">
+    <div class="proof-strip">
         <div class="container">
-            <h2>About Me</h2>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p class="about-lede">
-                        I'm a neuroscientist and engineer who likes building the tools that make hard experiments possible.
-                        I trained in biomedical engineering at Duke, then spent eight years at two Max Planck institutes,
-                        finishing a PhD in neurobiology at the Max Planck Institute for Biological Intelligence in Munich.
-                    </p>
-                    <p>
-                        For my PhD, I built a real-time <a href="vr-system.html">virtual reality system for freely moving mice</a>
-                        that tracked an animal's head at 360 frames per second and redrew its world in under 20 milliseconds.
-                        I then used ML to ask how the visual cortex combines what an animal sees with how it moves.
-                        That work took me across the full data stack, from electronics and motion capture through computer vision,
-                        statistical modeling, and terabyte-scale analysis pipelines.
-                    </p>
-                    <p>
-                        Today I work with research teams as an experimental research software engineering consultant through DeepBio Analytics, where I develop custom solutions for experimental systems with an emphasis on integration with the open-source hardware and software community. 
-                        
-                        If you're stuck on a technical problem or want to think an idea through, I'd love to hear from you.
-                    </p>
-                </div>
-
-                <aside class="glance-card">
-                    <h3>At a Glance</h3>
-                    <ul class="glance-list">
-                        <li>
-                            <span class="glance-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
-                            </span>
-                            <div>
-                                <strong>PhD, Neurobiology</strong>
-                                <span>Max Planck Institute for Biological Intelligence &amp; LMU Munich</span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="glance-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-                            </span>
-                            <div>
-                                <strong>8+ years of Max Planck research</strong>
-                                <span>Munich, Germany &amp; Jupiter, Florida</span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="glance-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
-                            </span>
-                            <div>
-                                <strong>Published in Current Biology</strong>
-                                <span>Neural coding and learning in visual cortex</span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="glance-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg>
-                            </span>
-                            <div>
-                                <strong>Featured in Werner Herzog's <em>Theater of Thought</em></strong>
-                                <span>and ZDF's Terra Xplore</span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="glance-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-                            </span>
-                            <div>
-                                <strong>Based in Boston, Massachusetts</strong>
-                                <span>Working with teams everywhere, remotely or in person</span>
-                            </div>
-                        </li>
-                    </ul>
-                </aside>
-            </div>
-
-            <div class="stack-pane">
-                <div class="stack-group">
-                    <h3>Core Stack</h3>
-                    <div class="skills">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">scikit-learn</span>
-                        <span class="skill-tag">scikit-image</span>
-                        <span class="skill-tag">OpenCV</span>
-                        <span class="skill-tag">C#</span>
-                        <span class="skill-tag">Git</span>
-                    </div>
-                </div>
-                <div class="stack-group">
-                    <h3>Experimental &amp; Open Neuro Stack</h3>
-                    <div class="skills">
-                        <span class="skill-tag">Unity3D</span>
-                        <span class="skill-tag">OptiTrack/Motive</span>
-                        <span class="skill-tag">Bonsai</span>
-                        <span class="skill-tag">UCLA Miniscope</span>
-                        <span class="skill-tag">HARP Ecosystem</span>
-                        <span class="skill-tag">Bpod</span>
-                        <span class="skill-tag">DeepLabCut</span>
-                        <span class="skill-tag">CaImAn/Minian</span>
-                    </div>
-                </div>
-            </div>
+            Currently building a low-latency VR arena for the Sarvestani Lab (Cornell)
+            &middot; PhD, Max Planck Institute for Biological Intelligence
+            &middot; <em>Current Biology</em>
         </div>
-    </section>
+    </div>
 
-    <section id="services">
+
+    <section id="services" class="section-alt">
         <div class="container">
             <h2>What I Can Do</h2>
             <p class="section-lede">
@@ -211,9 +122,9 @@
                 </article>
             </div>
 
-            <div class="services-cta">
-                <p><strong>Have a project in mind?</strong> A short call is the quickest way to find out whether I can help.</p>
-                <a href="https://calendar.proton.me/bookings#SpGPV7SrcuXcGaLuqsTHWILnbEaezkFiw4X9XvOZFs0=" class="btn btn-primary">Schedule a Call</a>
+            <div class="cta-box">
+                <p><strong>Have a rig or a pipeline in mind?</strong> A short call is the quickest way to find out whether I can help.</p>
+                <a href="https://calendar.proton.me/bookings#SpGPV7SrcuXcGaLuqsTHWILnbEaezkFiw4X9XvOZFs0=" class="btn btn-primary" target="_blank" rel="noopener">Book a 30-min scoping call</a>
             </div>
         </div>
     </section>
@@ -228,73 +139,109 @@
             <div class="services-grid">
                 <article class="service-card">
                     <h3>Sarvestani Lab</h3>
-                    <p class="client-affiliation">Madineh Sedigh-Sarvestani &middot; Cornell University / HHMI Investigator</p>
+                    <p class="client-affiliation">Madineh Sedigh-Sarvestani &middot; Cornell University &middot; HHMI Freeman Hrabowski Scholar</p>
                     <p>Low-latency audio-visual VR arena development for tree shrew behavior tasks. Trial structure, peripheral device control and logging with Bonsai and HARP.</p>
                     <div class="service-tags"><span>Unity3D</span><span>OptiTrack</span><span>C#</span><span>Bonsai</span><span>HARP</span></div>
+                    <!-- TODO: testimonial from Sedigh-Sarvestani -->
                 </article>
             </div>
-        </div>
-    </section>
 
-    <section id="experience">
-        <div class="container">
-            <h2>Experience</h2>
-            
-            <div class="experience-item">
-                <h3>Founder and Scientific Consultant - DeepBio Analytics LLC</h3>
-                    <p class="date">May 2026 - Present</p>
-                    <p>Founder of DeepBio Analytics, a research software engineering practice serving neuroscience research labs. I help clients design robust experimental protocols, develop custom research software and hardware integrations, and analyze complex neural data.
-                    </p>
-                    <p><br /></p>
-                    <p>This work draws directly on my PhD and postdoc research at the MPI for Biological Intelligence, where I built real-time computer-vision/VR pipelines and modeled neural activity across imaging, video, and behavioral datasets. 
-                    </p>
-                    <p><br /></p>
-                    <a href="https://github.com/DeepBio-Analytics" class="btn btn-secondary" target="_blank" rel="noopener">DeepBio on GitHub</a>
-            </div>
-
-            <div class="experience-item">
-                <h3>PhD Student and Postdoc</h3>
-                <p class="date">Max Planck Institute for Biological Intelligence | Oct 2018 - Dec 2024</p>
-                <p>Built immersive VR environments and ML pipelines to investigate how the brain integrates vision and body motion.</p>
-                <p><br /></p>
-                <p><strong>Selected Achievements:</strong></p>
-                <ul style="list-style-type: disc; padding-left: 40px;">
-                    <li>Developed a real-time VR system with sub-20 ms latency for freely moving rodents.</li>
-                    <li>Applied machine learning techniques to analyze large-scale neural and behavioral datasets, uncovering insights into sensory integration in the visual cortex.</li>
-                    <li>Featured in Werner Herzog's documentary <a href="https://www.imdb.com/title/tt21998502/">"Theater of Thought"</a> and the 
-                        ZDF program <a href="https://www.zdf.de/video/reportagen/staffel-2-erinnerung-was-kann-dein-gedaechtnis-mit-jasmina-neudecker-100/so-kannst-du-dein-gedaechtnis-tunen-100">Terra Xplore</a>.</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <h3>Research Fellow</h3>
-                <p class="date">Max Planck Florida Institute for Neuroscience | Jul 2016 - May 2018</p>
-                <p>Developed real-time computer vision pipelines for neuroimaging data and ran 2-photon calcium imaging experiments.</p>
-                <p><br /></p>
-                <p><strong>Selected Publications:</strong></p>
-                <ul style="list-style-type: disc; padding-left: 40px;">
-                    <li><a href="https://doi.org/10.1016/j.cub.2022.06.009">Selective enhancement of neural coding in V1 underlies fine-discrimination learning in tree shrew</a></li>
-                </ul>
+            <div class="cta-box">
+                <p><strong>Building something like this for your lab?</strong> Tell me about the system or dataset and we'll see where I can help.</p>
+                <a href="https://calendar.proton.me/bookings#SpGPV7SrcuXcGaLuqsTHWILnbEaezkFiw4X9XvOZFs0=" class="btn btn-primary" target="_blank" rel="noopener">Book a 30-min scoping call</a>
             </div>
         </div>
     </section>
 
-    <section id="education">
+    <section id="process" class="section-alt">
         <div class="container">
-            <h2>Education</h2>
-            <div class="education-item">
-                <h3>PhD - Neurobiology</h3>
-                <p class="date">MPI for Biological Intelligence & LMU Munich | 2018 - 2024</p>
-                <p>Explored neural computations and encoding of visual and movement information in mice with virtual reality and ML.</p>
-                <p>Read my dissertation here: 
-                    <a href="https://doi.org/10.5282/edoc.34734">Visual stimulus tuning in mouse primary visual cortex in freely moving immersive virtual reality</a>
+            <h2>How a Project Works</h2>
+
+            <ol class="process-steps">
+                <li class="process-step">
+                    <h3>Scoping call (30 min)</h3>
+                    <p>We talk through your system or dataset, your goals and your constraints.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Written scope and quote</h3>
+                    <p>A fixed price, or milestones for larger builds. Most projects fall between $10k and $20k. 50% to start.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Build (typically 6–10 weeks)</h3>
+                    <p>Weekly or bi-weekly check-ins, with working pieces you can test along the way.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Handoff</h3>
+                    <p>Code in your repository, documentation, and training for whoever will run it. 90 days of support for fixes and questions.</p>
+                </li>
+            </ol>
+
+            <p class="process-note">I can invoice through a university PO or grant funds. Work is mostly remote, with on-site visits possible in New England.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-text">
+                <p class="about-lede">
+                    If your rig can't keep up with your experiment, or your data has outgrown the scripts written for it,
+                    that is the kind of problem I work on. I'm a neuroscientist and engineer with a PhD in neurobiology from
+                    the Max Planck Institute for Biological Intelligence and LMU Munich, and 8+ years of Max Planck research.
+                </p>
+                <p>
+                    For my PhD, I built a <a href="vr-system.html">real-time virtual reality system for freely moving mice</a>
+                    that tracked an animal's head at 360 frames per second and redrew its world in under 20 milliseconds,
+                    then analyzed the resulting terabytes of imaging and behavior data. Today I work through DeepBio Analytics
+                    as a research software engineering consultant, integrating open-source hardware and software such as
+                    OptiTrack, HARP, Bonsai and Miniscope into systems your lab can run on its own. I'm based in Boston.
+                </p>
+                <p class="tools-line">
+                    <strong>Tools I work with:</strong> Python, PyTorch, scikit-learn, scikit-image, OpenCV, C#, Git, Unity3D,
+                    OptiTrack/Motive, Bonsai, UCLA Miniscope, HARP, Bpod, DeepLabCut, CaImAn/Minian.
                 </p>
             </div>
 
-            <div class="education-item">
-                <h3>Bachelor of Science - Biomedical Engineering</h3>
-                <p class="date">Duke University | 2012 - 2016</p>
-                <p>Studied biomedical engineering, biocompatible electronics, and brain-computer interfaces.</p>
+            <div class="background-strip">
+                <h3>Background</h3>
+                <ul>
+                    <li>Max Planck Institute for Biological Intelligence</li>
+                    <li>LMU Munich</li>
+                    <li>Duke</li>
+                    <li><a href="https://doi.org/10.1016/j.cub.2022.06.009"><em>Current Biology</em></a></li>
+                    <li>Herzog's <a href="https://www.imdb.com/title/tt21998502/"><em>Theater of Thought</em></a></li>
+                </ul>
+                <a href="about.html" class="strip-link">Full CV &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section-alt">
+        <div class="container">
+            <h2>Questions</h2>
+
+            <div class="faq">
+                <div class="faq-item">
+                    <h3>What does a project typically cost?</h3>
+                    <p>Most projects fall between $10k and $20k, scoped and quoted after the call. I work at a fixed price per project, or in milestones for larger builds, with 50% to start.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can you be paid from a grant or a university PO?</h3>
+                    <p>Yes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Remote or on-site?</h3>
+                    <p>Mostly remote. On-site visits are possible within New England.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Who owns the code?</h3>
+                    <p>You do. If you want to open-source it, I'll help package it.</p>
+                </div>
+                <!-- TODO: Matt to approve this wording (keep it non-critical of cores) -->
+                <div class="faq-item">
+                    <h3>How is this different from our institute's core?</h3>
+                    <p>Cores serve the whole institute and build tools for many labs. I build your lab's specific rig or pipeline, end to end, on your timeline.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -303,15 +250,15 @@
     <section id="contact">
         <div class="container">
             <h2>Get In Touch</h2>
-            <p style="text-align: center; margin-bottom: 1rem;">Feel free to reach out for collaborations or just a friendly chat!</p>
+            <p style="text-align: center; margin-bottom: 1.5rem;">Have a rig to build or a pipeline that's stuck? Book a 30-min call. If I'm not the right fit, I'll tell you who is.</p>
             <p style="text-align: center;">
-                <a href="mailto:matt@deepbioanalytics.com" class="btn btn-primary">Email Me</a>
-                <a href="https://calendar.proton.me/bookings#SpGPV7SrcuXcGaLuqsTHWILnbEaezkFiw4X9XvOZFs0=" class="btn btn-secondary">Schedule a Call</a>
+                <a href="https://calendar.proton.me/bookings#SpGPV7SrcuXcGaLuqsTHWILnbEaezkFiw4X9XvOZFs0=" class="btn btn-primary" target="_blank" rel="noopener">Book a 30-min scoping call</a>
+                <a href="mailto:matt@deepbioanalytics.com" class="btn btn-secondary">Email Me</a>
             </p>
         </div>
     </section>
 
-   <div id="footer-placeholder"></div>  
+   <div id="footer-placeholder"></div>
 
     <script src="script.js"></script>
 </body>
