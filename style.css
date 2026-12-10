@@ -162,10 +162,7 @@ h3 a:hover {
     font-size: clamp(1.75rem, 4.6vw, 2.9rem);
     line-height: 1.15;
     margin-bottom: 1rem;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--accent);
 }
 
 .hero-subhead {
