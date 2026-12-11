@@ -325,9 +325,10 @@ section h2::after {
 
 .background-strip {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     align-items: center;
-    gap: 0.5rem 1.5rem;
+    text-align: center;
+    gap: 0.6rem;
     max-width: 760px;
     margin: 2.5rem auto 0;
     padding: 1.25rem 1.5rem;
@@ -348,6 +349,7 @@ section h2::after {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 0.25rem 0.9rem;
 }
 
@@ -357,12 +359,15 @@ section h2::after {
     color: var(--text-secondary);
 }
 
+.background-strip li:nth-child(2)::after {
+    content: none;
+}
+
 .background-strip li a {
     font-weight: 600;
 }
 
 .background-strip .strip-link {
-    margin-left: auto;
     font-weight: 600;
     color: var(--accent);
     text-decoration: none;
@@ -412,8 +417,27 @@ section h2::after {
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
+}
+
+/* Selected Work: center cards, up to 3 per row */
+.services-grid.work-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.work-grid > .service-card {
+    flex: 0 1 calc((100% - 3rem) / 3);
+    max-width: calc((100% - 3rem) / 3);
+}
+
+@media (max-width: 768px) {
+    .work-grid > .service-card {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
 }
 
 .service-card {
@@ -1047,7 +1071,7 @@ footer {
     .services-grid,
     .projects-grid,
     .process-steps {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 
 }
